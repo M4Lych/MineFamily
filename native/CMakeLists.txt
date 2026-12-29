@@ -8,6 +8,6 @@ FetchContent_Declare(preloader_android
   GIT_TAG 0.2.2)
 FetchContent_MakeAvailable(preloader_android)
 add_library(minefamily SHARED src/main.cpp)
-target_link_libraries(minefamily PRIVATE preloader)
+target_link_libraries(minefamily PRIVATE preloader log)
 target_link_options(minefamily PRIVATE -Wl,-z,max-page-size=16384)
 target_compile_options(minefamily PRIVATE -O3)
