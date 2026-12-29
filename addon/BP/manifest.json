@@ -1,0 +1,58 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "MineFamily BP",
+  "description": "A wolf-family life add-on: raise your pup with its mama.",
+  "uuid": "9a745541-76bf-5867-aafe-8d4dd478c964",
+  "version": [
+   2,
+   0,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   70
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "11c3fca2-4462-5598-afa7-cd114957b145",
+   "version": [
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "entry": "scripts/main.js",
+   "uuid": "bdd54a97-1a92-5763-9804-f78c803f73fd",
+   "version": [
+    2,
+    0,
+    0
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "uuid": "3d8d7aaa-6df9-5570-8114-b5f116201bba",
+   "version": [
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.12.0"
+  },
+  {
+   "module_name": "@minecraft/server-ui",
+   "version": "2.4.0"
+  }
+ ]
+}

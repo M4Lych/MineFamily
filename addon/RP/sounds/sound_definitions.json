@@ -1,0 +1,41 @@
+{
+ "format_version": "1.14.0",
+ "sound_definitions": {
+  "minefamily.call": {
+   "category": "neutral",
+   "sounds": [
+    "sounds/minefamily/call"
+   ]
+  },
+  "minefamily.voice1": {
+   "category": "neutral",
+   "sounds": [
+    "sounds/minefamily/voice1"
+   ]
+  },
+  "minefamily.voice2": {
+   "category": "neutral",
+   "sounds": [
+    "sounds/minefamily/voice2"
+   ]
+  },
+  "minefamily.voice3": {
+   "category": "neutral",
+   "sounds": [
+    "sounds/minefamily/voice3"
+   ]
+  },
+  "minefamily.voice4": {
+   "category": "neutral",
+   "sounds": [
+    "sounds/minefamily/voice4"
+   ]
+  },
+  "minefamily.voice5": {
+   "category": "neutral",
+   "sounds": [
+    "sounds/minefamily/voice5"
+   ]
+  }
+ }
+}

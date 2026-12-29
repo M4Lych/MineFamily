@@ -1,0 +1,90 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minefamily:pup",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/pup"
+   },
+   "geometry": {
+    "default": "geometry.minefamily.pup"
+   },
+   "animations": {
+    "idle": "animation.minefamily.idle",
+    "walk": "animation.minefamily.walk",
+    "sit": "animation.minefamily.sit",
+    "attack": "animation.minefamily.attack",
+    "look": "animation.common.look_at_target",
+    "run": "animation.minefamily.run",
+    "carried": "animation.minefamily.carried",
+    "thrown": "animation.minefamily.thrown",
+    "fallen": "animation.minefamily.fallen",
+    "sleep": "animation.minefamily.sleep",
+    "eat": "animation.minefamily.eat",
+    "happy": "animation.minefamily.happy",
+    "angry": "animation.minefamily.angry",
+    "scared": "animation.minefamily.scared",
+    "cry": "animation.minefamily.cry",
+    "jealous": "animation.minefamily.jealous"
+   },
+   "scripts": {
+    "animate": [
+     "idle",
+     {
+      "walk": "!query.is_sitting && query.property('minefamily:pose') == 'none'"
+     },
+     {
+      "run": "query.modified_move_speed > 0.6 && query.property('minefamily:pose') == 'none'"
+     },
+     {
+      "sit": "query.is_sitting && query.property('minefamily:pose') == 'none'"
+     },
+     {
+      "attack": "variable.attack_time > 0"
+     },
+     "look",
+     {
+      "carried": "query.property('minefamily:pose') == 'carried'"
+     },
+     {
+      "thrown": "query.property('minefamily:pose') == 'thrown'"
+     },
+     {
+      "fallen": "query.property('minefamily:pose') == 'fallen'"
+     },
+     {
+      "sleep": "query.property('minefamily:pose') == 'sleep'"
+     },
+     {
+      "eat": "query.property('minefamily:pose') == 'eat'"
+     },
+     {
+      "happy": "query.property('minefamily:pose') == 'happy'"
+     },
+     {
+      "angry": "query.property('minefamily:pose') == 'angry'"
+     },
+     {
+      "scared": "query.property('minefamily:pose') == 'scared'"
+     },
+     {
+      "cry": "query.property('minefamily:pose') == 'cry'"
+     },
+     {
+      "jealous": "query.property('minefamily:pose') == 'jealous'"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.minefamily"
+   ],
+   "spawn_egg": {
+    "base_color": "#c9a06a",
+    "overlay_color": "#f4e9d0"
+   }
+  }
+ }
+}

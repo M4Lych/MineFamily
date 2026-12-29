@@ -1,0 +1,9 @@
+{
+  "type": "preload-native",
+  "name": "MineFamily",
+  "author": "MineFamily",
+  "version": "2.0.0",
+  "entry": "libminefamily.so",
+  "icon": "icon.png",
+  "minecraft_versions": []
+}

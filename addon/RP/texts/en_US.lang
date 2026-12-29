@@ -1,0 +1,4 @@
+entity.minefamily:mama.name=Mama Wolf
+item.spawn_egg.entity.minefamily:mama.name=Spawn Mama Wolf
+entity.minefamily:pup.name=Wolf Pup
+item.spawn_egg.entity.minefamily:pup.name=Spawn Wolf Pup
